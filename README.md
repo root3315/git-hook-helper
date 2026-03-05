@@ -14,6 +14,20 @@ This tool fixes that by keeping your custom hooks in a `.git-hooks/` directory (
 
 ## Installation
 
+### Using the install script (recommended)
+
+```bash
+./install.sh
+```
+
+This will install `git-hook-helper` to a directory in your PATH. You can customize the install location:
+
+```bash
+GIT_HOOK_HELPER_INSTALL_DIR=/usr/local/bin ./install.sh
+```
+
+### Manual installation
+
 Just drop `git_hook_helper.py` somewhere in your PATH and rename it:
 
 ```bash
