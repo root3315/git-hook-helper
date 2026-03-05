@@ -1,0 +1,2 @@
+# git-hook-helper has no external dependencies
+# Uses only Python standard library (argparse, pathlib, shutil, subprocess, os, sys)
